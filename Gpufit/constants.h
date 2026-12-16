@@ -19,7 +19,8 @@ enum ModelID {
     SPLINE_3D_PHASE_MULTICHANNEL = 12,
     SPLINE_4D = 13,
     SPLINE_5D = 14,
-    SINE = 15
+    SINE = 15,
+    ENVELOPED_SINE = 16
 };
 
 // estimator ID

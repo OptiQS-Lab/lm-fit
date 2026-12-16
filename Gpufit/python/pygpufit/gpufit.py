@@ -63,6 +63,7 @@ class ModelID:
     SPLINE_4D = 13
     SPLINE_5D = 14
     SINE = 15
+    ENVELOPED_SINE = 16
 
 
 class EstimatorID:
