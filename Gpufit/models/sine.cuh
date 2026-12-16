@@ -81,7 +81,7 @@ __device__ void calculate_sine(
     // derivative
     REAL * current_derivative = derivative + point_index;
     // partial derivatives
-    current_derivative[0 * n_points] = sin(p[1] * x + p[2]) + p[3];
+    current_derivative[0 * n_points] = sin(p[1] * x + p[2]);
     current_derivative[1 * n_points] = p[0] * cos(p[1] * x + p[2]) * x;
     current_derivative[2 * n_points] = p[0] * cos(p[1] * x + p[2]);
     current_derivative[3 * n_points] = 1;
